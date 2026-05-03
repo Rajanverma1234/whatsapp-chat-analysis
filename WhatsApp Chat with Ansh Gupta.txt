@@ -1,0 +1,12 @@
+12/25/24, 10:29 - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+7/22/25, 13:04 - You use a default timer for disappearing messages in new chats. New messages will disappear from this chat 24 hours after they're sent, except when kept. Tap to set your own default timer
+10/22/25, 17:59 - Ansh Gupta: FTTH-BC6A
+10/30/25, 20:12 - Ansh Gupta: create data dictionary it should include column description, data type, range, if its relevant or irrelavant perform data cleaning understand the relationship between the variables
+10/30/25, 20:12 - Ansh Gupta: data clean
+10/30/25, 20:13 - Ansh Gupta: data normalization and standradization
+10/30/25, 20:13 - Ansh Gupta: then u calculate important metrics like mean, median, mode etc skewness etc
+10/30/25, 20:14 - Ansh Gupta: data scaling and normalization
+2/5/26, 15:00 - Ansh Gupta: Tune baat kare the jija se apne us bande se baat karne ke liye
+2/5/26, 15:01 - Ansh Gupta: Mujhe lagta nahi hai razorpay me ho payega kyunki inka DSA bahut karra hai aur package 27 lpa hai
+2/5/26, 15:03 - Ansh Gupta: Bhai yaar apne sath sath mere bhi kar lena
+2/5/26, 15:51 - rajanverma0244: Abhi nahi ki pehle ml complete ho jaye phir karte h
